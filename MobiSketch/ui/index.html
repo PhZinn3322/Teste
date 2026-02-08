@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MobiSketch (V1)</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>MobiSketch (V1)</h1>
+
+      <div class="field">
+        <label for="width">Largura (mm)</label>
+        <input type="number" id="width" value="800" min="200" />
+      </div>
+
+      <div class="field">
+        <label for="height">Altura (mm)</label>
+        <input type="number" id="height" value="900" min="200" />
+      </div>
+
+      <div class="field">
+        <label for="depth">Profundidade (mm)</label>
+        <input type="number" id="depth" value="450" min="200" />
+      </div>
+
+      <div class="field">
+        <label for="thickness">Espessura (mm)</label>
+        <select id="thickness">
+          <option value="15">15</option>
+          <option value="18" selected>18</option>
+          <option value="25">25</option>
+        </select>
+      </div>
+
+      <div class="field checkbox">
+        <label>
+          <input type="checkbox" id="has_back" checked />
+          Possui fundo
+        </label>
+      </div>
+
+      <div class="field" id="back_thickness_field">
+        <label for="back_thickness">Espessura do fundo (mm)</label>
+        <select id="back_thickness">
+          <option value="3" selected>3</option>
+          <option value="6">6</option>
+        </select>
+      </div>
+
+      <div class="actions">
+        <button id="generate">Gerar movel</button>
+        <button id="export">Gerar lista de corte (CSV)</button>
+      </div>
+
+      <div class="status" id="status">Pronto.</div>
+
+      <div class="preview">
+        <h2>Preview lista de corte</h2>
+        <ul id="preview_list"></ul>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

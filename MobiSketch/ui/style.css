@@ -1,0 +1,90 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f4f4;
+  color: #222;
+}
+
+.container {
+  padding: 16px;
+}
+
+h1 {
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
+}
+
+.field.checkbox {
+  flex-direction: row;
+  align-items: center;
+}
+
+.field label {
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.field input,
+.field select {
+  padding: 6px 8px;
+  font-size: 14px;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+button {
+  padding: 8px 12px;
+  font-size: 14px;
+  background: #2d6cdf;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+button:hover {
+  background: #1f56b5;
+}
+
+.status {
+  margin-top: 16px;
+  padding: 8px;
+  background: #fff;
+  border: 1px solid #ddd;
+  font-size: 13px;
+}
+
+.preview {
+  margin-top: 16px;
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+.preview h2 {
+  font-size: 14px;
+  margin: 0 0 8px 0;
+}
+
+.preview ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.preview li {
+  font-size: 12px;
+  padding: 4px 0;
+  border-bottom: 1px solid #eee;
+}
